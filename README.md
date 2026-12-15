@@ -1,2 +1,23 @@
-# java-tetris
-NEON TETRIS — Java Swing 테트리스
+# NEON TETRIS
+
+좌우 방향키로 이동, 위 방향키로 회전, 아래 방향키로 내리기, Space로 하드 드롭. 가로 한 줄을 채워 제거하고 점수를 올립니다.
+
+## 실행
+
+Java 21 이상에서 다음 명령으로 실행합니다.
+
+    javac -encoding UTF-8 NeonTetris.java
+    java NeonTetris
+
+Enter: 시작 / P: 일시정지·재개 / R: 다시 시작
+
+## 플레이 설명
+
+좌우 방향키로 이동, 위 방향키로 회전, 아래 방향키로 내리기, Space로 하드 드롭. 가로 한 줄을 채워 제거하고 점수를 올립니다.
+
+컴파일과 실제 실행 화면을 확인했습니다.
+
+![실제 실행 화면](screenshot.png)
+
+외부 이미지·음악 에셋 없이 도형으로 만든 2D 미니 게임입니다. 생성형 AI의 도움을 받아 제작했습니다.
+
